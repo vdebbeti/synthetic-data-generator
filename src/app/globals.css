@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --surface-1: #ffffff;
+  --surface-2: #f8fafc;
+  --surface-3: #eef2f7;
+  --text-primary: #172033;
+  --text-muted: #526075;
+  --text-faint: #738096;
+  --accent: #7c3aed;
+  --accent-text: #5b21b6;
+  --accent-muted: #f3e8ff;
+  --accent-border: #d8b4fe;
+  --card-border: #d7dee9;
+  --inner-border: #e1e7ef;
+  --divider: #dbe3ed;
+  --warning-bg: #fff8e6;
+  --warning-border: #f6d98a;
+  --warning-text: #8a5700;
+  --warning-body: #765b2c;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--surface-2); }
+body { margin: 0; background: var(--surface-2); color: var(--text-primary); font-family: Arial, Helvetica, sans-serif; }
+button, input, select, textarea { font: inherit; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
